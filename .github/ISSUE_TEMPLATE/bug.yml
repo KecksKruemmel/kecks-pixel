@@ -1,0 +1,38 @@
+name: 🐛 Bug melden / Report a bug
+description: Etwas funktioniert nicht / Something is broken
+labels:
+- bug
+body:
+- type: textarea
+  id: what
+  attributes:
+    label: Was ist passiert? / What happened?
+  validations:
+    required: true
+- type: input
+  id: glyph
+  attributes:
+    label: Welches Zeichen? / Which character?
+    placeholder: z. B. ß
+  validations:
+    required: false
+- type: input
+  id: app
+  attributes:
+    label: Programm / App
+    placeholder: Figma, Word, Browser ...
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Version
+    placeholder: z. B. 1.000
+  validations:
+    required: true
+- type: textarea
+  id: media
+  attributes:
+    label: Screenshot oder Video / Screenshot or video
+  validations:
+    required: false
