@@ -3,7 +3,6 @@
   <img src="docs/brand/banner.webp" width="100%" alt="Kecks Pixel">
 </picture>
 
-# Kecks Pixel
 
 <p>
   <a href="https://github.com/KecksKruemmel/kecks-pixel/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/KecksKruemmel/kecks-pixel?logo=github&style=flat-square&labelColor=0c0b10&logoColor=white&color=f59a10"></a>
@@ -11,8 +10,9 @@
   <img alt="Lizenz OFL 1.1" src="https://img.shields.io/badge/Lizenz-OFL%201.1-f59a10?style=flat-square&labelColor=0c0b10&logoColor=white">
 </p>
 
-**A free pixel font with soft-rounded corners – for games, thumbnails, Minecraft edits and retro designs.**
-Kostenlose Pixelschrift mit leicht abgerundeten Pixeln – für Games, Thumbnails, Minecraft-Edits und Retro-Designs.
+A free pixel font with slightly rounded pixels, made for games, thumbnails and Minecraft edits.
+
+Kostenlose Pixelschrift mit leicht abgerundeten Pixeln für Games, Thumbnails und Minecraft Edits.
 
 ![Kecks Pixel specimen](out/specimen.png)
 
@@ -27,15 +27,13 @@ Kostenlose Pixelschrift mit leicht abgerundeten Pixeln – für Games, Thumbnail
 Get the ZIP from [Releases](https://github.com/KecksKruemmel/kecks-pixel/releases/latest) or download `out/KecksPixel-Regular.ttf` directly.
 Install: double-click the `.ttf` and press **Install**.
 
-Sharpest at sizes in steps of 10 px (10, 20, 30, 40 …) – one font pixel is exactly a tenth of the font size.
+Sharpest at sizes in steps of 10 px (10, 20, 30, 40 …), because one font pixel is exactly a tenth of the font size.
 
 ## License
 
 **SIL Open Font License 1.1** (see [OFL.txt](OFL.txt)).
 
-- ✅ Free for personal **and commercial** use (videos, thumbnails, logos, games, apps, websites, print)
-- ✅ Embed, modify and redistribute
-- ❌ Don't sell the font file on its own
+You can use it for free, also commercially: in videos, thumbnails, logos, games, apps, websites and print. You may embed, change and share it. Only selling the font file on its own is not allowed.
 
 Credit is appreciated but not required: *Font: Kecks Pixel by KecksKruemmel*
 
