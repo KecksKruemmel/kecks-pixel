@@ -1,9 +1,14 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/brand/banner-still.webp">
+  <img src="docs/brand/banner.webp" width="100%" alt="Kecks Pixel">
+</picture>
+
 # Kecks Pixel
 
 <p>
-  <a href="https://github.com/KecksKruemmel/kecks-pixel/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/KecksKruemmel/kecks-pixel?style=flat&labelColor=0c0912&color=f59b5b&logo=github&logoColor=white"></a>
-  <a href="https://github.com/KecksKruemmel/kecks-pixel/releases"><img alt="Downloads gesamt" src="https://img.shields.io/github/downloads/KecksKruemmel/kecks-pixel/total?style=flat&labelColor=0c0912&color=f59b5b&label=Downloads"></a>
-  <img alt="Lizenz OFL 1.1" src="https://img.shields.io/badge/Lizenz-OFL%201.1-9a80f5?style=flat&labelColor=0c0912">
+  <a href="https://github.com/KecksKruemmel/kecks-pixel/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/KecksKruemmel/kecks-pixel?logo=github&style=flat-square&labelColor=0c0b10&logoColor=white&color=f59a10"></a>
+  <a href="https://github.com/KecksKruemmel/kecks-pixel/releases"><img alt="Downloads gesamt" src="https://img.shields.io/github/downloads/KecksKruemmel/kecks-pixel/total?label=Downloads&style=flat-square&labelColor=0c0b10&logoColor=white&color=f59a10"></a>
+  <img alt="Lizenz OFL 1.1" src="https://img.shields.io/badge/Lizenz-OFL%201.1-f59a10?style=flat-square&labelColor=0c0b10&logoColor=white">
 </p>
 
 **A free pixel font with soft-rounded corners – for games, thumbnails, Minecraft edits and retro designs.**
@@ -11,7 +16,11 @@ Kostenlose Pixelschrift mit leicht abgerundeten Pixeln – für Games, Thumbnail
 
 ![Kecks Pixel specimen](out/specimen.png)
 
-**Try it online:** https://kecksKruemmel.github.io/kecks-pixel/
+<p align="center">
+  <a href="https://keckskruemmel.github.io/kecks-pixel/"><img src="docs/brand/try.webp" height="46" alt="Try it online"></a>
+  <a href="https://github.com/KecksKruemmel/kecks-pixel/releases/latest"><img src="docs/brand/dl_silver.webp" height="46" alt="Download"></a>
+  <a href="https://discord.gg/bPB3p9ranD"><img src="docs/brand/discord.webp" height="46" alt="Discord"></a>
+</p>
 
 ## Download
 
